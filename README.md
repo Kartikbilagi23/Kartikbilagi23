@@ -1,50 +1,33 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:00F5A0,50:7C3AED,100:0F0C29&height=260&section=header&text=KARTIK%20BILAGI&fontSize=62&fontColor=ffffff&animation=twinkling&fontAlignY=40&desc=%7B%20Backend%20Engineer%20%7D%20%E2%80%A2%20%7B%20Systems%20Thinker%20%7D%20%E2%80%A2%20%7B%20Problem%20Solver%20%7D&descSize=16&descAlignY=62" />
+<img src="assets/header.svg" alt="Kartik Bilagi - Backend Engineer" width="100%" />
 
-<a href="https://github.com/Kartikbilagi23">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=900&color=00F5A0&center=true&vCenter=true&width=720&height=45&lines=%3E+Designing+systems+that+don't+break+at+scale;%3E+Redis+%7C+Kafka+%7C+BullMQ+%7C+PostgreSQL;%3E+500%2B+problems+solved+and+counting;%3E+Shipping+real+projects%2C+not+tutorials" alt="Typing SVG" />
-</a>
-
-<br/><br/>
+<br/>
 
 <img src="https://img.shields.io/badge/Class%20of-2028-7C3AED?style=for-the-badge&labelColor=0F0C29" />
 <img src="https://img.shields.io/badge/Focus-Backend%20%26%20Distributed%20Systems-00F5A0?style=for-the-badge&labelColor=0F0C29" />
 <img src="https://img.shields.io/badge/SIH-Participant-FF6B6B?style=for-the-badge&labelColor=0F0C29" />
 <img src="https://komarev.com/ghpvc/?username=Kartikbilagi23&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS&labelColor=0F0C29" />
 
+<br/><br/>
+
+<img src="assets/terminal.svg" alt="terminal intro" width="80%" />
+
+<br/><br/>
+
+<img src="assets/marquee.svg" alt="tech stack" width="100%" />
+
 </div>
 
 <br/>
 
-## `~/whoami`
-
-```ts
-const kartik = {
-  role: "Backend Developer",
-  studying: "Computer Engineering (Class of 2028)",
-  currentlyBuilding: ["GeoFind", "Airline Booking System", "AR Safety Training"],
-  obsessedWith: ["system design", "event-driven architecture", "clean APIs"],
-  practice: "Competitive Programming (C++)",
-  philosophy: "First, solve the problem. Then, write the code.",
-  openTo: ["internships", "open source", "hackathon teams"],
-};
-```
-
-<br/>
-
-## ⚙️ Tech Arsenal
+## 🧬 What I Do
 
 <div align="center">
 
-| | |
-|:--|:--|
-| **Languages** | <img src="https://skillicons.dev/icons?i=cpp,js,ts,python&theme=dark" /> |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=react,html,css&theme=dark" /> |
-| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,graphql&theme=dark" /> |
-| **Databases** | <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis&theme=dark" /> |
-| **DevOps & Observability** | <img src="https://skillicons.dev/icons?i=docker,jenkins,prometheus,grafana&theme=dark" /> |
-| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,postman&theme=dark" /> |
+| ⚙️ Backend Engineering | 🏗️ System Design | 🧠 Problem Solving |
+|:--:|:--:|:--:|
+| APIs, queues, caching, auth, payments | Event-driven, fault-tolerant, observable | 500+ problems on LeetCode, Codeforces, CSES |
 
 </div>
 
@@ -76,7 +59,7 @@ const kartik = {
 *Backend-first reservation engine*
 
 - 🔒 Redis seat locking (no double booking)
-- ♻️ Idempotent payment & booking requests
+- ♻️ Idempotent booking & payment requests
 - 📬 BullMQ queues + Dead Letter Queue
 - 💳 Razorpay integration
 - 📈 Prometheus & Grafana monitoring
@@ -102,7 +85,7 @@ const kartik = {
 <td width="50%" valign="top">
 
 ### 🧠 Competitive Programming
-*Daily grind, 500+ problems solved*
+*Daily grind*
 
 - LeetCode
 - Codeforces
@@ -117,27 +100,15 @@ const kartik = {
 
 <br/>
 
-## 🏗️ How I Think About Systems
+## 🏗️ Under the Hood: Airline Booking Flow
 
-A simplified look at the reliability patterns I use in my booking backend:
-
-```mermaid
-flowchart LR
-    A([Client]) --> B[API Server]
-    B --> C{Redis Seat Lock}
-    C -- locked --> D[(PostgreSQL)]
-    C -- taken --> X([Reject: seat unavailable])
-    B --> E[Idempotency Key Check]
-    E --> F[[BullMQ Queue]]
-    F --> G[Razorpay Payment]
-    F -. retries exhausted .-> H[[Dead Letter Queue]]
-    B --> I[Prometheus Metrics]
-    I --> J[Grafana Dashboards]
-```
+<div align="center">
+<img src="assets/flow.svg" alt="booking flow animation" width="100%" />
+</div>
 
 <br/>
 
-## 📊 GitHub Stats
+## 📊 Stats
 
 <div align="center">
 
@@ -152,13 +123,7 @@ flowchart LR
 
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Kartikbilagi23&bg_color=0F0C29&color=00F5A0&line=7C3AED&point=ffffff&area=true&hide_border=true" />
 
-</div>
-
 <br/>
-
-## 🏆 Trophies
-
-<div align="center">
 
 <img src="https://github-profile-trophy.vercel.app/?username=Kartikbilagi23&theme=onedark&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" />
 
@@ -169,14 +134,10 @@ flowchart LR
 ## 🐍 Contribution Snake
 
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/Kartikbilagi23/Kartikbilagi23/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake Animation" />
-
+<img src="https://raw.githubusercontent.com/Kartikbilagi23/Kartikbilagi23/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake" />
 </div>
 
 <br/>
-
-## 📫 Let's Connect
 
 <div align="center">
 
