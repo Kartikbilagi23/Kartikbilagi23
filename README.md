@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Kartik Bilagi - Backend Engineer" width="100%" />
+<img src="header.svg" alt="Kartik Bilagi - Backend Engineer" width="100%" />
 
 <br/>
 
@@ -11,11 +11,11 @@
 
 <br/><br/>
 
-<img src="assets/terminal.svg" alt="terminal intro" width="80%" />
+<img src="terminal.svg" alt="terminal intro" width="80%" />
 
 <br/><br/>
 
-<img src="assets/marquee.svg" alt="tech stack" width="100%" />
+<img src="marquee.svg" alt="tech stack" width="100%" />
 
 </div>
 
@@ -103,7 +103,7 @@
 ## 🏗️ Under the Hood: Airline Booking Flow
 
 <div align="center">
-<img src="assets/flow.svg" alt="booking flow animation" width="100%" />
+<img src="flow.svg" alt="booking flow animation" width="100%" />
 </div>
 
 <br/>
