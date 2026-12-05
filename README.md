@@ -1,144 +1,172 @@
-<!-- ANIMATED HEADER -->
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0C29,50:302B63,100:24243E&height=200&section=header&text=Kartik%20Bilagi&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Backend%20Developer&descSize=17&descAlignY=60" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:00F5A0,50:7C3AED,100:0F0C29&height=260&section=header&text=KARTIK%20BILAGI&fontSize=62&fontColor=ffffff&animation=twinkling&fontAlignY=40&desc=%7B%20Backend%20Engineer%20%7D%20%E2%80%A2%20%7B%20Systems%20Thinker%20%7D%20%E2%80%A2%20%7B%20Problem%20Solver%20%7D&descSize=16&descAlignY=62" />
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=800&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+Scalable+Backend+Systems+%F0%9F%9A%80;Competitive+Programmer+%F0%9F%A7%A0;Node.js+%7C+TypeScript+%7C+PostgreSQL;Turning+Ideas+Into+Real+Projects+%E2%9A%A1" alt="Typing SVG" />
+<a href="https://github.com/Kartikbilagi23">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=900&color=00F5A0&center=true&vCenter=true&width=720&height=45&lines=%3E+Designing+systems+that+don't+break+at+scale;%3E+Redis+%7C+Kafka+%7C+BullMQ+%7C+PostgreSQL;%3E+500%2B+problems+solved+and+counting;%3E+Shipping+real+projects%2C+not+tutorials" alt="Typing SVG" />
 </a>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Class%20of-2028-7C3AED?style=for-the-badge&labelColor=0F0C29" />
+<img src="https://img.shields.io/badge/Focus-Backend%20%26%20Distributed%20Systems-00F5A0?style=for-the-badge&labelColor=0F0C29" />
+<img src="https://img.shields.io/badge/SIH-Participant-FF6B6B?style=for-the-badge&labelColor=0F0C29" />
+<img src="https://komarev.com/ghpvc/?username=Kartikbilagi23&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS&labelColor=0F0C29" />
+
+</div>
 
 <br/>
 
-<img src="https://img.shields.io/badge/GitHub-Kartikbilagi23-181717?style=for-the-badge&logo=github" />
-<img src="https://img.shields.io/badge/Graduation-2028-7C3AED?style=for-the-badge" />
-<img src="https://komarev.com/ghpvc/?username=Kartikbilagi23&style=for-the-badge&color=blueviolet&label=PROFILE+VIEWS" />
+## `~/whoami`
 
-</div>
+```ts
+const kartik = {
+  role: "Backend Developer",
+  studying: "Computer Engineering (Class of 2028)",
+  currentlyBuilding: ["GeoFind", "Airline Booking System", "AR Safety Training"],
+  obsessedWith: ["system design", "event-driven architecture", "clean APIs"],
+  practice: "Competitive Programming (C++)",
+  philosophy: "First, solve the problem. Then, write the code.",
+  openTo: ["internships", "open source", "hackathon teams"],
+};
+```
 
----
+<br/>
 
-## ⚡ About Me
-
-- 🎓 Computer Engineering student graduating in 2028.
-- 💻 Interested in Backend Engineering and Full-Stack Development.
-- 🚀 Building real-world applications and distributed systems.
-- 🧠 Practising DSA and Competitive Programming.
-- ⚙️ Exploring system design, databases and event-driven architectures.
-- 🌱 Always learning and improving.
-
----
-
-## 💻 Tech Arsenal
+## ⚙️ Tech Arsenal
 
 <div align="center">
 
-### Languages
-
-<img src="https://skillicons.dev/icons?i=cpp,js,ts,python" />
-
-### Frontend & Backend
-
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,html,css" />
-
-### Databases & Infrastructure
-
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,docker" />
-
-### DevOps & Tools
-
-<img src="https://skillicons.dev/icons?i=jenkins,git,github,prometheus,grafana,postman" />
+| | |
+|:--|:--|
+| **Languages** | <img src="https://skillicons.dev/icons?i=cpp,js,ts,python&theme=dark" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,html,css&theme=dark" /> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,graphql&theme=dark" /> |
+| **Databases** | <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis&theme=dark" /> |
+| **DevOps & Observability** | <img src="https://skillicons.dev/icons?i=docker,jenkins,prometheus,grafana&theme=dark" /> |
+| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,postman&theme=dark" /> |
 
 </div>
 
----
+<br/>
 
 ## 🚀 Featured Projects
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 📍 GeoFind
+*Geospatial place discovery platform*
 
-Geospatial place discovery platform.
+- 🧭 Geohashing & Haversine distance search
+- ⚡ Redis caching layer
+- 🔗 GraphQL APIs
+- 📡 Kafka event streaming
+- 🐳 Docker + Jenkins CI/CD
 
-- Geohashing & Haversine
-- Redis caching
-- GraphQL APIs
-- Kafka event streaming
-- Docker & Jenkins CI/CD
+`React` `TypeScript` `Node.js` `PostgreSQL`
 
-**React · TypeScript · Node.js · PostgreSQL**
-
-<a href="https://github.com/Kartikbilagi23/Geofind">View Repository →</a>
+[**→ View Repository**](https://github.com/Kartikbilagi23/Geofind)
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### ✈️ Airline Booking System
+*Backend-first reservation engine*
 
-Backend-focused airline reservation system.
+- 🔒 Redis seat locking (no double booking)
+- ♻️ Idempotent payment & booking requests
+- 📬 BullMQ queues + Dead Letter Queue
+- 💳 Razorpay integration
+- 📈 Prometheus & Grafana monitoring
 
-- Redis seat locking
-- Idempotency
-- BullMQ & Dead Letter Queue
-- Razorpay integration
-- Prometheus & Grafana
-
-**Node.js · Prisma · PostgreSQL · Redis**
+`Node.js` `Prisma` `PostgreSQL` `Redis`
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🦺 AR Safety Training System
+*Vocational safety training for industry*
 
-Interactive vocational safety training platform.
+- ⚠️ Hazard awareness modules
+- 🦺 PPE training
+- 🛠️ Admin dashboard
+- 📍 Real-time worker tracking
 
-- Hazard awareness
-- PPE training
-- Admin dashboard
-- Real-time worker tracking
-
-**React · Node.js · PostgreSQL · Socket.IO**
+`React` `Node.js` `PostgreSQL` `Socket.IO`
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🧠 Competitive Programming
+*Daily grind, 500+ problems solved*
 
 - LeetCode
 - Codeforces
 - CSES Problem Set
-- DSA & algorithmic problem solving
+- DSA & algorithmic thinking
 
-**C++ · Algorithms · Data Structures**
+`C++` `Algorithms` `Data Structures`
 
 </td>
 </tr>
 </table>
 
----
+<br/>
 
-## 📊 GitHub Analytics
+## 🏗️ How I Think About Systems
 
-<div align="center">
+A simplified look at the reliability patterns I use in my booking backend:
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Kartikbilagi23&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kartikbilagi23&layout=compact&theme=tokyonight&hide_border=true" />
+```mermaid
+flowchart LR
+    A([Client]) --> B[API Server]
+    B --> C{Redis Seat Lock}
+    C -- locked --> D[(PostgreSQL)]
+    C -- taken --> X([Reject: seat unavailable])
+    B --> E[Idempotency Key Check]
+    E --> F[[BullMQ Queue]]
+    F --> G[Razorpay Payment]
+    F -. retries exhausted .-> H[[Dead Letter Queue]]
+    B --> I[Prometheus Metrics]
+    I --> J[Grafana Dashboards]
+```
 
 <br/>
 
-<img width="65%" src="https://streak-stats.demolab.com?user=Kartikbilagi23&theme=tokyonight&hide_border=true" />
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Kartikbilagi23&show_icons=true&theme=radical&hide_border=true&bg_color=0F0C29&title_color=00F5A0&icon_color=7C3AED&text_color=ffffff" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kartikbilagi23&layout=compact&theme=radical&hide_border=true&bg_color=0F0C29&title_color=00F5A0&text_color=ffffff" />
+
+<br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=Kartikbilagi23&theme=radical&hide_border=true&background=0F0C29&ring=7C3AED&fire=00F5A0&currStreakLabel=00F5A0" />
+
+<br/><br/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Kartikbilagi23&bg_color=0F0C29&color=00F5A0&line=7C3AED&point=ffffff&area=true&hide_border=true" />
 
 </div>
 
----
+<br/>
 
-## 🐍 Watch My Contributions Get Eaten!
+## 🏆 Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Kartikbilagi23&theme=onedark&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" />
+
+</div>
+
+<br/>
+
+## 🐍 Contribution Snake
 
 <div align="center">
 
@@ -146,18 +174,18 @@ Interactive vocational safety training platform.
 
 </div>
 
----
+<br/>
 
-## 🤝 Let's Connect
+## 📫 Let's Connect
 
 <div align="center">
 
-<a href="https://github.com/Kartikbilagi23"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://github.com/Kartikbilagi23"><img src="https://img.shields.io/badge/GitHub-Kartikbilagi23-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 <br/><br/>
 
-**"First, solve the problem. Then, write the code."**
+> *"First, solve the problem. Then, write the code."*
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0C29,50:7C3AED,100:00F5A0&height=120&section=footer" />
 
 </div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0C29,50:302B63,100:24243E&height=100&section=footer" />
